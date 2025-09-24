@@ -1,0 +1,21 @@
+DISPLAY FILTERING COMMANDS
+Filter by Source IP => ip.src==192.168.1.1
+Filter by Destination IP => ip.dst==192.168.1.1
+Filter by TCP Port =>tcp.port==443
+Filter by Destination TCP Port=> tcp.dstport==53
+Filter by source UDP Port=> udp.srcport==8080
+Filter by protocol => dns
+Filter by URL=> http.host=="www.google.com"
+Filter by URL=> http.host contains"google"
+
+CAPTURE FILTER COMMANDS
+Only traffic to/from  IP => host 192.168.1.1
+Only traffic from IP => src host 192.168.1.1
+Only traffic to IP => dst host 192.168.1.1
+Only TCP traffic => tcp
+Only UDP traffic => udp
+Only HTTP (port 80) => tcp and port 80
+Only DNS (port 53 UDP) => udp and port 53
+TCP from IP on port 443 => tcp and src host 192.168.1.1 and port 443
+ICMP (ping) => icmp
+DNS query going to IP and port 53 => udp and dst host 1.1.1.1 and dst port 53
